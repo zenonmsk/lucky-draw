@@ -1,0 +1,72 @@
+/* Import Font Charm từ Google */
+@import url('https://fonts.googleapis.com/css2?family=Charm:wght@400;700&display=swap');
+
+/* --- Scrollbar Tùy chỉnh --- */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #d97706;
+  border-radius: 10px;
+}
+
+/* --- Animations --- */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-down {
+  animation: fadeInDown 0.3s ease-out forwards;
+}
+
+/* --- Nút Bấm Tết (Custom Button) --- */
+.tet-btn {
+  padding: 10px 40px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+  background: linear-gradient(to bottom, #ff0000, #8b0000);
+  border: 2px solid #ffd700;
+  color: #ffd700;
+  border-radius: 40px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+  font-family: 'Charm', cursive;
+}
+
+.tet-btn:hover:not(:disabled) {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #ffd700;
+}
+
+/* --- Item Lịch sử --- */
+.history-item {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+/* --- Typography (Tiêu đề) --- */
+.tet-title {
+  text-shadow: 2px 2px 0 #8B0000, -2px -2px 0 #8B0000, 4px 4px 10px rgba(255, 215, 0, 0.5);
+  font-family: 'Charm', cursive;
+}
+
+.tet-overlay-text {
+  text-shadow: 4px 4px 0 #8B0000;
+  font-family: 'Charm', cursive;
+}
